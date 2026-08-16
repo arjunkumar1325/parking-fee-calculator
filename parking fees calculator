@@ -1,0 +1,10 @@
+hours=float(input("enter the parking hours :"))
+if hours <=2 :
+  fees=20 rupees
+elif hours<5 :
+  fees =40 rupees 
+elif hours<=10 :
+  fees=70 rupees
+else :
+  fees=120 rupees
+print("pay : ₹ ",fees)
